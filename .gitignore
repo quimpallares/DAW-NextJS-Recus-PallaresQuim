@@ -1,0 +1,21 @@
+# Ignora archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Ignora ficheros de logs
+*.log
+
+# Carpeta de configuración de VS Code: se ignora todo salvo los ajustes compartidos
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Node modules
+node_modules/
+
+# Variables d'entorn (contenen dades sensibles)
+.env.local
+.env
+
+# Carpeta de build de Next.js
+.next/
